@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cutroom — Local video clipper for Windows</title>
+<meta name="description" content="Turn long recordings into short, captioned videos. Cutroom runs locally on Windows, with a built-in posting calendar.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f5ef;color:#181913;font:17px Arial,sans-serif;--hot:#ff5629;--edge:6vw}a{color:inherit;text-decoration:none}header,nav,a,footer,.rail,.label,.controls{display:flex;align-items:center}header,footer,.rail{justify-content:space-between}header{height:88px;margin:0 var(--edge);border-bottom:1px solid #18191340;position:relative;z-index:3}a{gap:10px}.logo{font-size:29px;letter-spacing:-1.7px;font-weight:800}svg{width:36px;color:var(--hot)}nav{gap:32px;font-size:15px}nav a:hover,footer a:hover{text-decoration:underline}.hero{position:relative;display:grid;align-items:center;min-height:min(750px,78svh);overflow:hidden;padding:6vw var(--edge) 7vw}.copy{position:relative;z-index:1;max-width:58%;pointer-events:none}.copy a{pointer-events:auto}.label,small,.rail,footer{font:13px Consolas,monospace;letter-spacing:-.1px}.label:before{content:"";width:9px;height:9px;background:var(--hot);border-radius:50%;margin-right:9px}h1,h2,h3,p{margin:0}h1{font-size:clamp(68px,8.8vw,165px);line-height:.89;letter-spacing:-.068em;margin:28px 0 26px -5px}p{font-size:clamp(17px,1.43vw,23px);line-height:1.46;letter-spacing:-.03em;max-width:440px;color:#50514d}.cta{width:fit-content;font-size:17px;letter-spacing:-.35px;font-weight:600;background:#191a16;color:white;padding:19px 24px;border-radius:50px;transition:transform .2s,background .2s;margin:30px 0 14px}.cta:hover{transform:translateY(-3px);background:#343631}.cta svg{width:20px;color:#ff7951;margin-right:7px}.cta span{margin-left:18px}canvas{position:absolute;width:64%;height:100%;right:-7%;cursor:crosshair;touch-action:pan-y}.rail{margin:0 var(--edge) 52px;gap:16px}.scale{height:36px;flex:1;background:repeating-linear-gradient(90deg,#777 0 1px,transparent 1px 9px) bottom/100% 10px no-repeat,repeating-linear-gradient(90deg,#151511 0 1px,transparent 1px 90px) bottom/100% 24px no-repeat;position:relative}.scale:after{content:'';position:absolute;inset:0 28% -6px 34%;background:#ff562929;border-inline:3px solid var(--hot)}
+section{padding:90px var(--edge)}.dark{background:#1a1a18;color:#f6f5ef}.dark p{color:#bebfb7}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5vw;margin-top:68px}h2{font-size:clamp(48px,6vw,108px);line-height:.96;letter-spacing:-.074em}h3{font-size:28px;letter-spacing:-1.3px;margin:18px 0 13px}.grid small{color:#ff805e}.grid p,li{font-size:17px;line-height:1.55}article{border-top:1px solid #ffffff42;padding-top:18px}ol{max-width:690px;padding-left:20px}li{padding:9px}code{background:#e9e8e1;padding:4px}details{margin-top:26px;max-width:750px;overflow-wrap:anywhere}summary{cursor:pointer;margin-bottom:14px}footer{border-top:1px solid #2224;margin:0 var(--edge);padding:25px 0}
+@media(max-width:760px){header{height:70px}.logo{font-size:24px}nav{gap:14px;font-size:14px}.hero{display:flex;flex-direction:column;padding-top:42px;align-items:start}.copy{max-width:100%}h1{font-size:15.5vw;margin-top:22px}canvas{position:relative;width:115%;height:80vw;right:7.5%;margin:-4vw 0 -10vw;z-index:0}.grid{grid-template-columns:1fr;gap:34px}section{padding-block:60px}.rail{margin-bottom:30px}.cta{font-size:16px;padding:17px 19px}.label,small{font-size:12px}footer{gap:15px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><header><a class="logo" href="#"><svg viewBox="0 0 36 32"><path fill="currentColor" d="M1 16 11 2h11L12 16l10 14H11zm14 0L25 2h10L25 16l10 14H25z"/></svg>Cutroom</a><nav><a href="#studio">Features</a><a href="#install">Installation ↘</a></nav></header>
+<main><div class="hero"><canvas aria-hidden="true"></canvas><div class="copy"><div class="label">Windows x64 · Preview 0.1</div><h1>Keep the<br>good parts.</h1><p>Turn a long recording into short, captioned clips. Find the moment, frame it and plan your next post on your own PC.</p>
+<a class="cta" href="Cutroom-Windows.zip" download><svg viewBox="0 0 20 20" fill="currentColor"><path d="M0 3l8-1v7H0zm10-1.2L20 0v9H10zM0 11h8v7l-8-1zm10 0h10v9l-10-1.8z"/></svg>Download for Windows <span>↓</span></a><small>Free ZIP · Setup downloads models separately</small></div></div>
+<div class="rail">00:00:00<div class="scale"></div>00:00:30</div>
+<section class="dark" id="studio"><h2>From recording<br>to posting queue.</h2><div class="grid">
+<article><small>01 / Select</small><h3>Find a story</h3><p>Search the transcript, ask local AI for highlights or set precise in and out points yourself.</p></article>
+<article><small>02 / Edit</small><h3>Make it fit</h3><p>Reframe for vertical feeds, stack a facecam over gameplay and highlight each word as it’s spoken.</p></article>
+<article><small>03 / Plan</small><h3>Pick a day</h3><p>Save a caption and a local reminder for each clip. You decide when to publish and mark it posted.</p></article></div></section>
+<section id="install"><h2>Set up Cutroom.</h2><ol><li>Extract the entire ZIP. Allow 15–25 GB of working space plus your footage. This preview is unsigned.</li><li>Review <code>WINDOWS.txt</code> and the scripts. Open PowerShell in the extracted Cutroom folder and run <code>.\setup.ps1</code> with internet access. For manual editing only, use <code>.\setup.ps1 -SkipModels</code>.</li><li>Run <code>.\start.ps1</code> and open <code>http://127.0.0.1:8765</code> in Edge or Chrome. Stop with <code>.\stop.ps1</code>.</li></ol>
+<details><summary>Where does my footage go?</summary>Cutroom stores videos, transcripts and exports in the local data folder. The default setup needs no account. Use a trusted Windows session and keep the loopback service private. The optional Gemini setting sends approved transcript text for analysis.</details><details><summary>Verify this download · SHA-256</summary><small id="digest">ec712ab1ecea2572bda66e55426aa03abe51b812ce55fbd01ad070d406c4ca76</small></details></section></main>
+<footer>Cutroom · Windows preview <a href="#install">Setup guide ↑</a></footer>
+<script>
+const c=document.querySelector('canvas'),ctx=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches
+let x=0,y=0,px=0,py=0,last=-1
+function resize(){let k=Math.min(2,devicePixelRatio);c.width=c.clientWidth*k;c.height=c.clientHeight*k;frame(0,true)}
+function frame(t,force=false){
+ if(!force&&t-last<42)return
+ last=t
+ let w=c.width,h=c.height,r=Math.min(w,h)*.328
+ ctx.clearRect(0,0,w,h);px+=(x-px)*.12;py+=(y-py)*.12
+ const time=still?0:t/3000
+ ctx.save();ctx.translate(w*.51,h*.49);ctx.rotate(-.68+px*.29)
+ for(let j=0;j<165;j++){
+ const a=j*Math.PI*2/165
+ for(let i=0;i<46;i++){
+ let b=i*Math.PI*2/46+a*2+time,k=.347+.11*Math.sin(3*a+time+py)
+ let rad=r*(1+k*Math.cos(b)+.09*Math.cos(2*a+time)),z=k*Math.sin(b)
+ let X=rad*Math.cos(a),Y=rad*Math.sin(a)*(.72+py*.16)+z*r*.72
+ let light=(1+Math.sin(b+.75*Math.cos(a)))/2
+ let s=r*(.003+.012*light)*(.86+.2*Math.sin(a))
+ ctx.fillStyle='rgba(255,75,19,'+(.24+.76*light)+')'
+ ctx.beginPath();ctx.arc(X,Y,s,0,7);ctx.fill()
+ }}
+ ctx.restore()
+}
+resize();onresize=resize;c.onpointermove=e=>{x=e.offsetX/c.clientWidth-.5;y=e.offsetY/c.clientHeight-.5};c.onpointerleave=()=>x=y=0
+if(!still)requestAnimationFrame(function tick(t){if(scrollY<innerHeight)frame(t);requestAnimationFrame(tick)})
+</script></body></html>
+
+
